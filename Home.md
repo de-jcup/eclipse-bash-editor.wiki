@@ -7,4 +7,4 @@ It can be directly installed by eclipse market place client or from website http
 ## How to apply default dark theme colours?
 Please go to 
 `Window->Preferences->Bash Editor->Syntax coloring`
- and klick to "Restore Defaults for Dark Theme" and then "OK" or "Apply".
+ and klick on Button `"Restore Defaults for Dark Theme"` and then `"OK"` or `"Apply"`.
