@@ -4,7 +4,18 @@ Eclipse bash editor is a simple plugin which enables users to edit bash files (.
 
 It can be directly installed by eclipse market place client or from website https://marketplace.eclipse.org/content/bash-editor. It has no dependencies and works on Linux, Windows and Mac out of the box.
 
-It is very small (<200 kb)
+It is very small.
+
+It has following features:
+- Syntax highlighting
+- Outline
+- Validation
+- Colors can be customized. Also additional defaults for dark theme exists.
+- Bracket switching + highlighting
+- Block commenting (CTRL+7)
+- Auto bracket closing for []
+- Small
+- Works on Linux, Windows and Mac out of the box.
 
 ## FAQ
 ### How to apply default dark theme colours?
