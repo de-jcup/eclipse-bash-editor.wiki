@@ -1,8 +1,8 @@
 ![Bash Editor Logo](https://github.com/de-jcup/eclipse-bash-editor/blob/master/basheditor-plugin/html/images/bash-editor-logo.png)
 ## About
-Eclipse bash editor is a simple plugin which enables users to edit bash files (.sh).
+Eclipse bash editor is a eclipse plugin which enables users to edit bash files (.sh) in eclipse IDE.
 
-It can be directly installed by eclipse market place client or from website https://marketplace.eclipse.org/content/bash-editor. It has no dependencies and works on Linux, Windows and Mac out of the box.
+It can be directly installed by eclipse market place client or from website https://marketplace.eclipse.org/content/bash-editor. It has no special dependencies and works on Linux, Windows and Mac out of the box.
 
 It is very small.
 
@@ -16,6 +16,7 @@ It has following features:
 - Auto bracket closing for []
 - Small
 - Works on Linux, Windows and Mac out of the box.
+- A integrated eclipse help
 
 ## FAQ
 ### How to apply default dark theme colours?
