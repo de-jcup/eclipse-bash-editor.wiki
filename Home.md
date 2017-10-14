@@ -16,7 +16,7 @@ It has following features:
 - Auto bracket closing for []
 - Small
 - Works on Linux, Windows and Mac out of the box.
-- A integrated eclipse help
+- Has a small integrated eclipse help
 
 There are also some videos about bash editor features available at <a href="https://www.youtube.com/playlist?list=PLaBYAz_I_8tF7sZVIcUv8zOVe2RMiWn-L">YouTube</a>.
 ## FAQ
