@@ -6,7 +6,7 @@ It can be directly installed by eclipse market place client or from website http
 
 [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=3536358 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
-It has following features:
+## Features
 - Syntax highlighting
 - Outline
 - Quick outline (`CTRL + o`)
