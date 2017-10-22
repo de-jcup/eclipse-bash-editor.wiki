@@ -4,7 +4,7 @@ Eclipse bash editor is a eclipse plugin which enables users to edit bash files (
 
 It can be directly installed by eclipse market place client or from website https://marketplace.eclipse.org/content/bash-editor. It has no special dependencies and works on Linux, Windows and Mac out of the box.
 
-It is very small.
+[![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=3536358 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
 It has following features:
 - Syntax highlighting
@@ -17,6 +17,7 @@ It has following features:
 - Small
 - Works on Linux, Windows and Mac out of the box.
 - Has a small integrated eclipse help
+- It has a very small foot print
 
 There are also some videos about bash editor features available at <a href="https://www.youtube.com/playlist?list=PLaBYAz_I_8tF7sZVIcUv8zOVe2RMiWn-L">YouTube</a>.
 ## FAQ
