@@ -17,6 +17,7 @@ It has following features:
 - Small
 - Works on Linux, Windows and Mac out of the box.
 - Has a small integrated eclipse help
+  (online [preview on master branch](https://rawgit.com/de-jcup/eclipse-bash-editor/master/basheditor-plugin/html/toc.html)  )
 - It has a very small foot print
 
 There are also some videos about bash editor features available at <a href="https://www.youtube.com/playlist?list=PLaBYAz_I_8tF7sZVIcUv8zOVe2RMiWn-L">YouTube</a>.
