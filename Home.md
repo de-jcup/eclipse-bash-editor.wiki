@@ -9,16 +9,17 @@ It can be directly installed by eclipse market place client or from website http
 It has following features:
 - Syntax highlighting
 - Outline
+- Quick outline (`CTRL + o`)
 - Validation
+  (Just a simple syntax validation)
 - Colors can be customized. Also additional defaults for dark theme exists.
-- Bracket switching + highlighting
-- Block commenting (CTRL+7)
+- Bracket switching (`CTRL + p`) + highlighting
+- Block commenting (`CTRL + 7`)
 - Auto bracket closing for []
-- Small
+- Small plugin size
 - Works on Linux, Windows and Mac out of the box.
 - Has a small integrated eclipse help
   (online [preview on master branch](https://rawgit.com/de-jcup/eclipse-bash-editor/master/basheditor-plugin/html/toc.html)  )
-- It has a very small foot print
 
 There are also some videos about bash editor features available at <a href="https://www.youtube.com/playlist?list=PLaBYAz_I_8tF7sZVIcUv8zOVe2RMiWn-L">YouTube</a>.
 ## FAQ
