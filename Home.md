@@ -22,11 +22,3 @@ It can be directly installed by eclipse market place client or from website http
   (online [preview on master branch](https://rawgit.com/de-jcup/eclipse-bash-editor/master/basheditor-plugin/html/toc.html)  )
 
 There are also some videos about bash editor features available at <a href="https://www.youtube.com/playlist?list=PLaBYAz_I_8tF7sZVIcUv8zOVe2RMiWn-L">YouTube</a>.
-## FAQ
-### How to apply default dark theme colours?
-Please go to 
-`Window->Preferences->Bash Editor->Syntax coloring`
- and klick on Button `"Restore Defaults for Dark Theme"` and then `"OK"` or `"Apply"`.
-
-### Do I need cygwin etc. on windows?
-No. The editor has not such dependencies.
