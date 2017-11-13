@@ -16,7 +16,7 @@ It can be directly installed by eclipse market place client or from website http
 - Colors can be customized. Also additional defaults for dark theme exists.
 - Bracket switching (`CTRL + p`) + highlighting
 - Block commenting (`CTRL + 7`)
-- Auto bracket closing for []
+- Auto bracket closing for [] and {}
 - Small plugin size
 - Works on Linux, Windows and Mac out of the box.
 - Has a small integrated eclipse help
