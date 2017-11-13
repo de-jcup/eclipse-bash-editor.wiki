@@ -10,7 +10,7 @@ It can be directly installed by eclipse market place client or from website http
 - Syntax highlighting
 - Outline
 - Quick outline (`CTRL + o`)
-- Simple code completion (existing words + Bash and wellknown GNU commands)
+- Simple [code completion](https://github.com/de-jcup/eclipse-bash-editor/wiki/Code-completion) (existing words + Bash and wellknown GNU commands)
 - Validation
   (Just a simple syntax validation)
 - Colors can be customized. Also additional defaults for dark theme exists.
