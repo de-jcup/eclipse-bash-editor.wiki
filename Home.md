@@ -7,7 +7,7 @@ It can be directly installed by eclipse market place client or from website http
 [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=3536358 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
 ## Features
-- Syntax highlighting
+- [Syntax highlighting](https://github.com/de-jcup/eclipse-bash-editor/wiki/FAQ#how-to-apply-default-dark-theme-colours)
 - Outline
 - Quick outline (`CTRL + o`)
 - Simple [code completion](https://github.com/de-jcup/eclipse-bash-editor/wiki/Code-completion) (existing words + Bash and wellknown GNU commands)
