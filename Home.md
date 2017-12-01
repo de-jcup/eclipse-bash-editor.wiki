@@ -19,6 +19,7 @@ It can be directly installed by eclipse market place client or from website http
 - Auto bracket closing for [] and {}
 - Small plugin size
 - Works on Linux, Windows and Mac out of the box.
+- Supports [files without file extensions](https://github.com/de-jcup/eclipse-bash-editor/wiki/Files-without-file-extension)
 - Has a small integrated eclipse help
   (online [preview on master branch](https://rawgit.com/de-jcup/eclipse-bash-editor/master/basheditor-plugin/html/toc.html)  )
 
