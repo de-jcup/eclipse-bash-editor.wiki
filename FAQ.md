@@ -8,7 +8,7 @@ Please go to
 ### Do I need cygwin etc. on windows?
 No. The editor has not such dependencies.
 
-### Why is bash editor not automatically associated with other script files?
+### Why is bash editor not automatically associated with other script file types?
 It seems it's possible to edit fish shell scripts (see https://github.com/de-jcup/eclipse-bash-editor/issues/85) also with bash editor.
 But the bash editor is for bash scripts designed. If it works with other shell script languages too this is very nice, but
 those script languages will not be official supported. The bash editor is written for bash scripts.
