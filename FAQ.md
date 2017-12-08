@@ -18,3 +18,9 @@ Anyway, if you want to associate other script files with bash editor you can do 
 ![image](https://user-images.githubusercontent.com/11644753/33759753-bb97c0c8-dc03-11e7-9c1c-d8b721796eee.png)  
 Then add associated editor:  
 ![image](https://user-images.githubusercontent.com/11644753/33759673-76943808-dc03-11e7-975b-3a289ae247a6.png)
+
+### How can I execute shell scripts with bash editor?
+There was a discussion about this at https://github.com/de-jcup/eclipse-bash-editor/issues/81 with result that
+bash editor has no such implementation because there exists already plugins for this case - e.g.
+https://marketplace.eclipse.org/content/easyshell . 
+
