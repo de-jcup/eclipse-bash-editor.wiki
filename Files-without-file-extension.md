@@ -1,5 +1,5 @@
 # Convenience popup entries
-When having bash scripts without file extensions normally this is always a little bit inconvenient in eclipse when opening with a dedicated editor : `Open Width -> Other ... > Select ....`
+When having bash scripts without file extensions normally this is always a little bit inconvenient in eclipse when opening with a dedicated editor : `Open with -> Other ... > Select ....`
 
 Bash editor supports a popup entry in navigator, package explorer etc. for files having not a file extension but a first line starting with `#!` and having a `bash` inside.
 
