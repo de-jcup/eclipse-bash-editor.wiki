@@ -21,5 +21,6 @@ It can be directly installed by eclipse market place client or from website http
 - Supports [files without file extensions](https://github.com/de-jcup/eclipse-bash-editor/wiki/Files-without-file-extension)
 - Has a small integrated eclipse help
   (online [preview on master branch](https://rawgit.com/de-jcup/eclipse-bash-editor/master/basheditor-plugin/html/toc.html)  )
+- [Directly open scripts without file extensions](https://github.com/de-jcup/eclipse-bash-editor/wiki/Open-scripts-without-file-extension)
 
 There are also some videos about bash editor features available at <a href="https://www.youtube.com/playlist?list=PLaBYAz_I_8tF7sZVIcUv8zOVe2RMiWn-L">YouTube</a>.
