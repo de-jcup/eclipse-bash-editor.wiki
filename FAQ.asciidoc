@@ -33,3 +33,9 @@ There was a discussion about this at https://github.com/de-jcup/eclipse-bash-edi
 bash editor has no such implementation because there exists already plugins for this case - e.g.
 https://marketplace.eclipse.org/content/easyshell . 
 
+# How can I install bash editor automatically (e.g. docker)?
+On a linux docker image you can easily install the plugin automatically by using p2 director with following command:
+
+`/opt/eclipse/eclipse -application org.eclipse.equinox.p2.director -noSplash -repository 'https://dl.bintray.com/de-jcup/basheditor' -installIU 'de.jcup.basheditor'`
+
+see https://github.com/de-jcup/eclipse-bash-editor/issues/99
