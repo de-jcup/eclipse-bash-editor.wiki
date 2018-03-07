@@ -11,6 +11,7 @@ It can be directly installed by eclipse market place client or from website http
 - Outline
 - Quick outline (`CTRL + o`)
 - Simple [code completion](https://github.com/de-jcup/eclipse-bash-editor/wiki/Code-completion) (existing words + Bash and wellknown GNU commands)
+- Tooltips for wellknown commands
 - [Validation](https://github.com/de-jcup/eclipse-bash-editor/wiki/Validation)
 - Colors can be customized. Also [additional defaults for dark theme](https://github.com/de-jcup/eclipse-bash-editor/wiki/FAQ#how-to-apply-default-dark-theme-colours) exists.
 - Bracket switching (`CTRL + p`) + highlighting
