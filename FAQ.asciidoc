@@ -39,3 +39,6 @@ On a linux docker image you can easily install the plugin automatically by using
 `/opt/eclipse/eclipse -application org.eclipse.equinox.p2.director -noSplash -repository 'https://dl.bintray.com/de-jcup/basheditor' -installIU 'de.jcup.basheditor'`
 
 see https://github.com/de-jcup/eclipse-bash-editor/issues/99
+
+# How can I install bash editor offline?
+Normally the eclispe marketplace should be the preferred way to install. But if *absolutely necessary*, you can use a local update site. An example zip file of an update site for `bash editor` in version `1.5.3` is available at https://github.com/de-jcup/eclipse-bash-editor/issues/110. It also describes howto integrate newer versions
