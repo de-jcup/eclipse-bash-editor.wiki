@@ -1,3 +1,5 @@
+This area is about code contribution
+
 ## GIT settings
 After checkout please configure (local):
 ```
