@@ -62,5 +62,8 @@ Travis does only call `gradlew build` so all eclipse independent parts are teste
 ## Create the project
 Currently the build is done in `oldschool way` which means the Eclipse RCP tools are used to build the plugin site.
 
+# Milestones and versions
+We use github milestones for release planning. A milestone represents always a version. A release will always have a link to corresponding milestone and its closed issues. So its automatically the release letter...
+
 # Deployment
 Deployment to eclipse marketplace is done by [de-jcup](https://github.com/de-jcup)
