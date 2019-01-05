@@ -39,7 +39,7 @@ For more information look at : http://www.vogella.com/tutorials/EclipsePlugin/ar
 
 # Build
 
-## Sepeation of plain java and eclipse parts
+## Separation of plain java and eclipse parts
 Currently it's not possible to build the project complete by gradle. I have also tried
 tycho maven approaches but was not happy with it.
 
