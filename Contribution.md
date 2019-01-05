@@ -9,7 +9,8 @@ For example:
 https://www.eclipse.org/downloads/packages/release/2018-12/r/eclipse-ide-rcp-and-rap-developers
 
 ## Gradle
-There is no need for any installation of gradle because we will use gradle wrapper (`gradlew`).
+There is no need for any installation of gradle because we will use gradle wrapper (`gradlew`) which
+will automatically download or reuse defined gradle version.
 Also no special gradle settings are necessary (except when you are behind a proxy...).
 
 ## GIT settings
