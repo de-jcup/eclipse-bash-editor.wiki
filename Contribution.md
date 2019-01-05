@@ -65,5 +65,7 @@ Currently the build is done in `oldschool way` which means the Eclipse RCP tools
 # Milestones and versions
 We use github milestones for release planning. A milestone represents always a version. A release will always have a link to corresponding milestone and its closed issues. So its automatically the release letter...
 
+For example look at : https://github.com/de-jcup/eclipse-bash-editor/releases/tag/v1.5.3
+
 # Deployment
 Deployment to eclipse marketplace is done by [de-jcup](https://github.com/de-jcup)
