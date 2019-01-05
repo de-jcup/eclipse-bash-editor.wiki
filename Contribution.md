@@ -1,4 +1,12 @@
 This area is about code contribution
+# Initial
+## Java Runtime
+Ensure you got access to a Java 8 JDK. Please use this. It's the minimum requirement for the plugin.
+Of course you can use a newer JDK but you must ensure you build for Java 8.
+
+## Use/Download a eclipse RCP editioin
+For example:
+https://www.eclipse.org/downloads/packages/release/2018-12/r/eclipse-ide-rcp-and-rap-developers
 
 ## GIT settings
 After checkout please configure (local):
@@ -10,3 +18,43 @@ git config color.ui auto
 git config push.default simple
 git config --add remote.origin.fetch +refs/tags/*:refs/tags/*
 ```
+## Import projects
+Execute a `./gradlew eclipse` - this will create project setup for non plugin projects.
+After this just do a normal `Import existings projects` in eclipse or use [EGradle](https://marketplace.eclipse.org/content/egradle-ide) or use Buildship (never tested).
+
+# Plugin development
+## Why eclipse 3 plugin
+Most example codes you will find online are written for eclipse 3.x plugins. The newer 4.x approach
+is model based and separates application meta information and code by using a graphical model and was designed for RCP programming.
+With 2018-xx RCP eclipse it seems to become more convenient to develop 4.x plugins. Having more experience and better tool support for 3.x development this plugin was developed as a 3.x plugin.
+
+## Run the plugin in development mode
+Just create a new launch Configuration for eclipse and start with all plugins.
+This will create a runtime workspace and launch another eclipse with plugin inside.
+For more information look at : http://www.vogella.com/tutorials/EclipsePlugin/article.html
+
+# Build
+## Sepeation of gradle and eclipse parts
+Currently it's not possible to build the project complete by gradle. I have also tried
+tycho maven approaches but was not happy with it.
+
+So I did following:
+- src/main/java and src/test/java will contain parts having no dependency to eclipse
+- src/main/java-eclipse and src/test/java-eclipse contain eclipse specific parts 
+
+Gradle setup is configured without eclipse parts. So doing a
+```
+./gradlew build
+```
+in root folder will execute all tests specified in `src/test/java`.
+
+I know this is not the smartest approach - but it works. Also it does force developers to separate their logic from
+eclipse parts and so many parts will be independent and reusable - e.g. for a command line tool or for developing plugins for another IDE and reusing code.
+## Travis Build
+Travis does only call `gradlew build` so all eclipse independent parts are tested.
+
+## Create the project
+Currently the build is done in `oldschool way` which means the Eclipse RCP tools are used to build the plugin site.
+
+# Deployment
+Deployment to eclipse marketplace is done by [de-jcup](https://github.com/de-jcup)
