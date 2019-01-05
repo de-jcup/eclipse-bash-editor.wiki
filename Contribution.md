@@ -8,6 +8,10 @@ Of course you can use a newer JDK but you must ensure you build for Java 8.
 For example:
 https://www.eclipse.org/downloads/packages/release/2018-12/r/eclipse-ide-rcp-and-rap-developers
 
+## Gradle
+There is no need for any installation of gradle because we will use gradlew wrapper (gradlew).
+Also no special gradle settings are necessary (except when you are behind a proxy...).
+
 ## GIT settings
 After checkout please configure (local):
 ```
@@ -34,7 +38,8 @@ This will create a runtime workspace and launch another eclipse with plugin insi
 For more information look at : http://www.vogella.com/tutorials/EclipsePlugin/article.html
 
 # Build
-## Sepeation of gradle and eclipse parts
+
+## Sepeation of plain java and eclipse parts
 Currently it's not possible to build the project complete by gradle. I have also tried
 tycho maven approaches but was not happy with it.
 
@@ -48,8 +53,9 @@ Gradle setup is configured without eclipse parts. So doing a
 ```
 in root folder will execute all tests specified in `src/test/java`.
 
-I know this is not the smartest approach - but it works. Also it does force developers to separate their logic from
-eclipse parts and so many parts will be independent and reusable - e.g. for a command line tool or for developing plugins for another IDE and reusing code.
+_I know this is not the smartest approach - but it works. Also it does force developers to separate their logic from_
+_eclipse parts and so many parts will be independent and reusable - e.g. for a command line tool or for developing plugins for another IDE and reusing code._
+
 ## Travis Build
 Travis does only call `gradlew build` so all eclipse independent parts are tested.
 
