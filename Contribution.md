@@ -29,7 +29,8 @@ After this just do a normal `Import existings projects` in eclipse or use [EGrad
 
 ## Video and information about JDK 11 issues
 At https://youtu.be/9_AQouAvehY you find a video showing the full import and launch process. It does also show
-some warnings appearing with usage of JDK 11 as launch environment.
+some warnings appearing with usage of JDK 11 as launch environment. There was an an issue with JDK 11 and RCP development, see [117](https://github.com/de-jcup/eclipse-bash-editor/issues/117)
+
 
 
 # Plugin development
