@@ -27,6 +27,11 @@ git config --add remote.origin.fetch +refs/tags/*:refs/tags/*
 Execute a `./gradlew eclipse` - this will create project setup for non plugin projects.
 After this just do a normal `Import existings projects` in eclipse or use [EGradle](https://marketplace.eclipse.org/content/egradle-ide) or use Buildship (never tested).
 
+## Video and information about JDK 11 issues
+At https://youtu.be/9_AQouAvehY you find a video showing the full import and launch process. It does also show
+some warnings appearing with usage of JDK 11 as launch environment.
+
+
 # Plugin development
 ## Why eclipse 3 plugin
 Most example codes you will find online are written for eclipse 3.x plugins. The newer 4.x approach
