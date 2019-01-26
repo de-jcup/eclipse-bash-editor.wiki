@@ -8,7 +8,7 @@ It can be directly installed by eclipse market place client or from website http
 
 ## Features
 - [Syntax highlighting](https://github.com/de-jcup/eclipse-bash-editor/wiki/FAQ#how-to-apply-default-dark-theme-colours)
-- Outline
+- Outlinehttps://rawgit.com/de-jcup/eclipse-bash-editor/master/basheditor-plugin/html/toc.html
 - Quick outline (`CTRL + o`)
 - Simple [code completion](https://github.com/de-jcup/eclipse-bash-editor/wiki/Code-completion) (existing words + Bash and wellknown GNU commands)
 - Tooltips for wellknown commands
@@ -23,6 +23,6 @@ It can be directly installed by eclipse market place client or from website http
 - Has a small integrated eclipse help
   (online [preview on master branch](https://rawgit.com/de-jcup/eclipse-bash-editor/master/basheditor-plugin/html/toc.html)  )
 - [Directly open scripts without file extensions](https://github.com/de-jcup/eclipse-bash-editor/wiki/Open-scripts-without-file-extension)
-- Provides save action - e.g. to call an external tool formatter
+- Provides save actions - e.g. to call an external source formatter
 
 There are also some videos about bash editor features available at <a href="https://www.youtube.com/playlist?list=PLaBYAz_I_8tF7sZVIcUv8zOVe2RMiWn-L">YouTube</a>.
