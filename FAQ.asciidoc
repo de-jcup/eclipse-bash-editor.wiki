@@ -4,6 +4,9 @@
 
 toc::[]
 
+# How can I use the debugger?
+Please see https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger[Debugger]
+
 # How to apply default dark theme colours?
 Please go to 
 `Window->Preferences->Bash Editor->Syntax coloring`
