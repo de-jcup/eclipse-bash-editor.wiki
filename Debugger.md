@@ -1,6 +1,9 @@
 With Bash Editor V2.0.0 a bash script debugger is included.
 ## What must be installed
 There is not much to do. Please refer to OS specific blocks below.
+- [Linux](https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger#does-it-work-with-linux)
+- [Windows](https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger#does-it-work-with-windows)
+- [Mac](https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger#does-it-work-with-mac)
 
 ## Screenshot
 ![image](https://user-images.githubusercontent.com/11644753/53704592-39224900-3e1e-11e9-93e4-5720305596e2.png)
@@ -33,6 +36,6 @@ Bash editor will simply use cmd.exe and bash to bring up a terminal visualizatio
 access to cmd.exe and a bash installation which is inside `PATH`.
 
 ## Does it work with Mac?
-It should work - currently I have no possibility to test it. But it should work - see Linux block before and the XTerminal command.
+It should work - currently I have no possibility to test it. Please see Linux block before and the XTerminal command. There should be a terminal command for apple which could be entered there.
 
   
