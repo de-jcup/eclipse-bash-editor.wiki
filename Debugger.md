@@ -13,8 +13,8 @@ script.
 - Eclipse will do a remote connection to the remote connection script and start debug session.
 - Temporary code will be automatically removed when debug session ends
 
-## Thanx
-Thanks to Alex Kosinsky and his previous work on [basheclipse] (https://sourceforge.net/projects/basheclipse/). The idea used there to enable debugging of Bashs scripts in Eclipse was also used in Bash-Editor. And without this inspiration the debugger would never been integrated. Thank you!
+## Thank goes to...
+Thanks to Alex Kosinsky and his previous work on [basheclipse](https://sourceforge.net/projects/basheclipse/). The idea used there to enable debugging of Bashs scripts in Eclipse was also used in Bash-Editor. And without this inspiration the debugger would never been integrated. Thank you!
 
 ## Where are the preferences?
 ![image](https://user-images.githubusercontent.com/11644753/53704410-bcdb3600-3e1c-11e9-911b-50e1e9925a5d.png)
