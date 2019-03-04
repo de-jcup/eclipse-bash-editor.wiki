@@ -1,4 +1,6 @@
 With Bash Editor V2.0.0 a bash script debugger is included.
+## What must be installed
+There is not much to do. Please refer to OS specific blocks below.
 
 ## Screenshot
 ![image](https://user-images.githubusercontent.com/11644753/53704592-39224900-3e1e-11e9-93e4-5720305596e2.png)
@@ -18,7 +20,6 @@ Thanks to Alex Kosinsky and his previous work on [basheclipse](https://sourcefor
 
 ## Where are the preferences?
 ![image](https://user-images.githubusercontent.com/11644753/53704410-bcdb3600-3e1c-11e9-911b-50e1e9925a5d.png)
-
 
 ## Does it work with Linux?
 Of course... When you are working with Gnome or Mate Desktop you have nothing to setup.
