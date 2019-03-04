@@ -56,6 +56,8 @@ You can test if your preference changes are working by pressing the `Test Termin
 You have to install a bash variant, e.g. `GIT for Windows` includes a full working bash. Bash editor will simply use `cmd.exe` and `bash` to bring up a terminal visualization on debug time. So you need at least 
 access to `cmd.exe` and have a bash installation inside `PATH`.
 
+CAUTION: There is currently a bug in V2.0.0 will be fixed in 2.0.1 see https://github.com/de-jcup/eclipse-bash-editor/issues/139 for details 
+
 [[section-mac]]
 == Mac
 It should work - currently I have no possibility to test it. Please see <<sectino-linux,Linux>> block before and the XTerminal command. There should be a terminal command for apple which could be entered there.
