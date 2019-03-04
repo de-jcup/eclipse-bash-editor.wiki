@@ -78,8 +78,6 @@ It should work - currently I have no possibility to test it. Please see <<sectin
 Please enable `Keep terminal always open` option in preferences. Having this option enabled you will always see the terminal output.
 If there is still no output,please test your terminal works by using <<section-preferences-test-terminal,Test Terminal>> button in preferences.
 
-CAUTION: There is currently a bug in V2.0.0 for Windows preventing debug execution. It will be fixed in 2.0.1 see https://github.com/de-jcup/eclipse-bash-editor/issues/139 for details
-
 
 == Technical details
 === How does it work?
