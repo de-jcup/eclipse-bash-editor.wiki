@@ -8,7 +8,7 @@ toc::[]
 Please see https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger[Debugger]
 
 # I have got problems to launch my script with debugger
-Please see https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger[Debugger]
+Please see https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger#trouble-shooting[Debugger trouble shooting]
 
 # How to apply default dark theme colours?
 Please go to 
