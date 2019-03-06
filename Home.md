@@ -1,6 +1,7 @@
 ![Bash Editor Logo](https://github.com/de-jcup/eclipse-bash-editor/blob/master/basheditor-plugin/html/images/bash-editor-logo.png)
+
 ## About
-Eclipse bash editor is a eclipse plugin which enables users to edit bash files (.sh) in eclipse IDE.
+Eclipse bash editor is a eclipse plugin which enables users to edit bash files (.sh) in eclipse IDE. It includes also an integrated bash script [debugger](https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger).
 
 It can be directly installed by eclipse market place client or from website https://marketplace.eclipse.org/content/bash-editor. It has no special dependencies and works on Linux, Windows and Mac out of the box.
 
@@ -9,8 +10,7 @@ It can be directly installed by eclipse market place client or from website http
 ## Features
 - Integrated [debugger](https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger)
 - [Syntax highlighting](https://github.com/de-jcup/eclipse-bash-editor/wiki/FAQ#how-to-apply-default-dark-theme-colours)
-- Outlinehttps://rawgit.com/de-jcup/eclipse-bash-editor/master/basheditor-plugin/html/toc.html
-- Quick outline (`CTRL + o`)
+- Outline and Quick outline (`CTRL + o`)
 - Simple [code completion](https://github.com/de-jcup/eclipse-bash-editor/wiki/Code-completion) (existing words + Bash and wellknown GNU commands)
 - Tooltips for wellknown commands
 - [Validation](https://github.com/de-jcup/eclipse-bash-editor/wiki/Validation)
@@ -26,4 +26,5 @@ It can be directly installed by eclipse market place client or from website http
 - [Directly open scripts without file extensions](https://github.com/de-jcup/eclipse-bash-editor/wiki/Open-scripts-without-file-extension)
 - Provides save actions - e.g. to call an external source formatter
 
+### Videos
 There are also some videos about bash editor features available at <a href="https://www.youtube.com/playlist?list=PLaBYAz_I_8tF7sZVIcUv8zOVe2RMiWn-L">YouTube</a>.
