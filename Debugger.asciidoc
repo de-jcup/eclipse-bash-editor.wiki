@@ -7,7 +7,7 @@ toc::[]
 == Introduction
 
 With Bash Editor V2.0.0 a bash script debugger is included.
-
+=== Video 
 There is a https://youtu.be/RADZtPY_rCQ[YouTube Video] available showing the debugger in action.
 
 //video::RADZtPY_rCQ[youtube]
