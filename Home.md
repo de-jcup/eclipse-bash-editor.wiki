@@ -9,7 +9,7 @@ It can be directly installed by eclipse market place client or from website http
 
 ## Features
 - Integrated [debugger](https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger)
-- Function hyperlinking
+- Function hyperlinking ([YouTube video](https://youtu.be/RNNnLEBc-ys))  
   Pressing `CTRL` when hoovering with mouse over a function call a hyperlink will appear. Also linking to 
   external files having the function inside is possible.
 - [Syntax highlighting](https://github.com/de-jcup/eclipse-bash-editor/wiki/FAQ#how-to-apply-default-dark-theme-colours)
