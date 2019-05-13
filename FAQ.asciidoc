@@ -10,6 +10,12 @@ Please see https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger[Debugger
 # I have got problems to launch my script with debugger
 Please see https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger#trouble-shooting[Debugger trouble shooting]
 
+# I am using an older eclipse version and some features are not working
+Bash editor can be at least started with Eclipse >= NEON (4.6) 
+but maybe some features (e.g. hyperlinking across files) will not work. Sometimes we have to use new features to
+get things working - sorry.
+So: Please try to use always the newest eclipse version... Normally you can always download a new eclipse package from https://www.eclipse.org/downloads/packages/ and just unpack it - no installation needed, just a `JRE` must be available.
+
 # How to apply default dark theme colours?
 Please go to 
 `Window->Preferences->Bash Editor->Syntax coloring`
