@@ -7,6 +7,9 @@ It can be directly installed by eclipse market place client or from website http
 
 [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=3536358 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
+> Remark: Try to use always the newest eclipse version. Bash editor can be at least started with Eclipse >= NEON (4.6) 
+>         but maybe some features (e.g. hyperlinking across files) will not work. 
+
 ## Features
 - Integrated [debugger](https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger)
 - Function hyperlinking ([YouTube video](https://youtu.be/RNNnLEBc-ys))  
