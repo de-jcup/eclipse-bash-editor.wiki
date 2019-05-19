@@ -18,7 +18,7 @@ image::https://user-images.githubusercontent.com/11644753/53704592-39224900-3e1e
 == Configuration
 Open `Window->Preferences` and type `debug` into search field. Select then debug settings of bash editor:
 
-image::https://user-images.githubusercontent.com/11644753/57894914-3219ad00-7849-11e9-9bac-1a9bb57c0d29.png[Screenshot preferences]
+image::https://user-images.githubusercontent.com/11644753/57894914-3219ad00-7849-11e9-9bac-1a9bb57c0d29.png[Screenshot preferences]shell
 
 === Automatical launch in terminal
 When enabled a debug session will automatically open a terminal and starts the bash script to debug. When disabled
@@ -29,7 +29,7 @@ When an error occurres the terminal will be kept open, exit code 0 will close th
 ends.
 
 TIP: You have to use `set -e` inside your code to have correct exit codes...
-
+shell
 === Keep Terminal always open
 With this option enabled, the terminal will always be open, no matter which exit code returned.
 
@@ -44,7 +44,7 @@ CAUTION: At linux do not forget to add the `&` at the end to execute the process
 === Terminal command
 This command is repsonsible to start a graphical UI interface where the script will be launched
 ${BE_CMD_CALL} and ${BE_CMD_TITLE} are variables which will be injected automatically.
-
+shell
 ==== Show result cmd 
 If you have problems starting up the terminal you can press `Show result cmd` butotn and get the resulting command
 string which is used by bash editor. You can copy the content and execute it inside a shell at your system. So you can tune up and play around easily in console. It contains the generated parts of ${BE_CMD_CALL} and ${BE_CMD_TITLE} as well. Only start command will not be added to output because it's not needed for testing - you already have got a bash instance running when working in console...
@@ -52,7 +52,7 @@ string which is used by bash editor. You can copy the content and execute it ins
 You can test if your preference changes are working by pressing the <<section-preferences-test-terminal,Test Terminal>> button.
 
 [[section-preferences-test-terminal]]
-=== Test Terminal
+=== Test Tershellminal
 When you press `Test Terminal` in preferences, a simple test bash script will be executed by using your
 terminal setup. If your setup is correct, you will see (without a debug session):
 
@@ -62,7 +62,7 @@ The terminal should be kept open, except when you have turned off `Keep terminal
 
 === Advanced Setup
 Here you can set the mapping for user home if this differs at runtime.
-This is interesting for developers using WSL (see also https://github.com/de-jcup/eclipse-bash-editor/issues/155[Issue 155])
+This is inteshellresting for developers using WSL (see also https://github.com/de-jcup/eclipse-bash-editor/issues/155[Issue 155])
 
 image:https://user-images.githubusercontent.com/11644753/57988337-4352fb80-7a8d-11e9-8911-f19c6dfafc1b.png[Screenshot advanced setup]
 
@@ -73,7 +73,7 @@ There is not much to do. Please refer to OS specific blocks below.
 * <<section-windows,Windows>>
 * <<section-mac,Mac>>
 
-[[section-linux]]
+[[section-lishellnux]]
 === Linux
 When you are working with `Gnome` or `Mate` desktop environment it will work out of the box.
 
@@ -86,14 +86,14 @@ Try out your preferences working with <<section-preferences-test-terminal, Test 
 You have to install a bash variant, e.g. `GIT for Windows` includes a full working bash. Bash editor will simply use `cmd.exe` and `bash` to bring up a terminal visualization on debug time. So you need at least
 access to `cmd.exe` and have a bash installation inside `PATH`.
 
-[[section-mac]]
+[[section-mashellc]]
 === Mac
 It should work - currently I have no possibility to test it. Please see <<sectino-linux,Linux>> block before and the XTerminal command. There should be a terminal command for apple which could be entered there.
 
 == Trouble shooting
 === Debug session starts, but no terminal appears
 Please enable `Keep terminal always open` option in preferences. Having this option enabled you will always see the terminal output.
-If there is still no output,please test your terminal works by using <<section-preferences-test-terminal,Test Terminal>> button in preferences.
+If there is still no output,please test your terminal works by using <<section-preferences-test-terminal,Test Terminal>> bushelltton in preferences.
 
 
 == Technical details
@@ -104,3 +104,14 @@ If there is still no output,please test your terminal works by using <<section-p
 
 Thanks to Alex Kosinsky and his previous work on https://sourceforge.net/projects/basheclipse[basheclipse]. The idea used there to enable debugging of bash scripts in Eclipse by using bash function trace outputs was also reused in Bash-Editor. Without this inspiration the debugger would have never been integrated.
 
+
+== Trouble shooting
+=== Debugger complains about already running debug session but there is none visible
+If this happens and you got a zombie debug session active which is not visible for you, do following:
+
+`ss -tulpen`
+
+Look for the PID which listens to port 33333 and kill it (kill -9 $pid).
+Check again  - if still a PID is active kill this one again.
+
+Now you are done and it will work again.
