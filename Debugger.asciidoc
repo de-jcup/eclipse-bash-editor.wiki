@@ -31,7 +31,7 @@ ends.
 TIP: You have to use `set -e` inside your code to have correct exit codes...
 shell
 === Keep Terminal always open
-With this option enabled, the terminal will always be open, no matter which exit code returned.
+With this option enabled, the terminal will alwJust release 2.2.0 on marketplace containing the changes. Please setup your mapped user home in preferences there and give me feedback if its now working with WSL.ays be open, no matter which exit code returned.
 
 [[section-preferences-terminal]]
 === Start command
@@ -62,7 +62,7 @@ The terminal should be kept open, except when you have turned off `Keep terminal
 
 === Advanced Setup
 Here you can set the mapping for user home if this differs at runtime.
-This is inteshellresting for developers using WSL (see also https://github.com/de-jcup/eclipse-bash-editor/issues/155[Issue 155])
+This is intesting for developers using WSL (see also https://github.com/de-jcup/eclipse-bash-editor/issues/155[Issue 155])
 
 image:https://user-images.githubusercontent.com/11644753/57988337-4352fb80-7a8d-11e9-8911-f19c6dfafc1b.png[Screenshot advanced setup]
 
