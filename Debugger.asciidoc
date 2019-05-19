@@ -18,7 +18,7 @@ image::https://user-images.githubusercontent.com/11644753/53704592-39224900-3e1e
 == Configuration
 Open `Window->Preferences` and type `debug` into search field. Select then debug settings of bash editor:
 
-image::https://user-images.githubusercontent.com/11644753/53704410-bcdb3600-3e1c-11e9-911b-50e1e9925a5d.png[Screenshot preferences]
+image::https://user-images.githubusercontent.com/11644753/57894914-3219ad00-7849-11e9-9bac-1a9bb57c0d29.png[Screenshot preferences]
 
 === Automatical launch in terminal
 When enabled a debug session will automatically open a terminal and starts the bash script to debug. When disabled
@@ -34,10 +34,20 @@ TIP: You have to use `set -e` inside your code to have correct exit codes...
 With this option enabled, the terminal will always be open, no matter which exit code returned.
 
 [[section-preferences-terminal]]
-=== XTerminal command
-TIP: This is only editable for Linux and Mac, for Windows this is not used.
+=== Start command
+The `start command` is an initial command which is used inside eclipse to start a foreign process (which will then execute the terminal command.
 
-Per default `x-terminal-emulator -e` will be used to open a terminal and execute a given string.
+${BE_TERMINAL} represents the (calculated) content of the next editor field in preferences.
+
+CAUTION: At linux do not forget to add the `&` at the end to execute the process in background.
+
+=== Terminal command
+This command is repsonsible to start a graphical UI interface where the script will be launched
+${BE_CMD_CALL} and ${BE_CMD_TITLE} are variables which will be injected automatically.
+
+==== Show result cmd 
+If you have problems starting up the terminal you can press `Show result cmd` butotn and get the resulting command
+string which is used by bash editor. You can copy the content and execute it inside a shell at your system. So you can tune up and play around easily in console. It contains the generated parts of ${BE_CMD_CALL} and ${BE_CMD_TITLE} as well. Only start command will not be added to output because it's not needed for testing - you already have got a bash instance running when working in console...
 
 You can test if your preference changes are working by pressing the <<section-preferences-test-terminal,Test Terminal>> button.
 
@@ -49,6 +59,12 @@ terminal setup. If your setup is correct, you will see (without a debug session)
 image::https://user-images.githubusercontent.com/11644753/53726043-75c96100-3e6d-11e9-9384-04c538752426.png[Screenshot terminal test button pressed]
 
 The terminal should be kept open, except when you have turned off `Keep terminal open on errors`.
+
+=== Advanced Setup
+Here you can set the mapping for user home if this differs at runtime.
+This is interesting for developers using WSL (see also https://github.com/de-jcup/eclipse-bash-editor/issues/155[Issue 155])
+
+image:https://user-images.githubusercontent.com/11644753/57988337-4352fb80-7a8d-11e9-8911-f19c6dfafc1b.png[Screenshot advanced setup]
 
 == Prerequisites
 There is not much to do. Please refer to OS specific blocks below.
