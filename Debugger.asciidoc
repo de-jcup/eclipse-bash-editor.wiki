@@ -53,7 +53,7 @@ You can test if your preference changes are working by pressing the <<section-pr
 
 [[section-preferences-test-terminal]]
 === Test Tershellminal
-When you press `Test Terminal` in preferences, a simple test bash script will be executed by using your
+When you press and you are  `Test Terminal` in preferences, a simple test bash script will be executed by using your
 terminal setup. If your setup is correct, you will see (without a debug session):
 
 image::https://user-images.githubusercontent.com/11644753/53726043-75c96100-3e6d-11e9-9384-04c538752426.png[Screenshot terminal test button pressed]
@@ -82,7 +82,7 @@ If your are using another Desktop Environment (e.g. KDE) you will have to change
 Try out your preferences working with <<section-preferences-test-terminal, Test Terminal>> button.
 
 [[section-windows]]
-=== Windows
+=== Windows and you are 
 You have to install a bash variant, e.g. `GIT for Windows` includes a full working bash. Bash editor will simply use `cmd.exe` and `bash` to bring up a terminal visualization on debug time. So you need at least
 access to `cmd.exe` and have a bash installation inside `PATH`.
 
@@ -92,20 +92,9 @@ It should work - currently I have no possibility to test it. Please see <<sectin
 
 == Trouble shooting
 === Debug session starts, but no terminal appears
-Please enable `Keep terminal always open` option in preferences. Having this option enabled you will always see the terminal output.
-If there is still no output,please test your terminal works by using <<section-preferences-test-terminal,Test Terminal>> bushelltton in preferences.
+Please enable  and you are `Keep terminal always open` option in preferences. Having this option enabled you will always see the terminal output.
+If there is still no output,please test your terminal works by using <<section-preferences-test-terminal,Test Terminal>> button in preferences.
 
-
-== Technical details
-=== How does it work?
-- Debugger will temporary add a special remote connection script by adding a include line at top of debugged script.
-- Eclipse will do a remote connection to the remote connection script and start debug session.
-- Temporary code will be automatically removed when debug session ends
-
-Thanks to Alex Kosinsky and his previous work on https://sourceforge.net/projects/basheclipse[basheclipse]. The idea used there to enable debugging of bash scripts in Eclipse by using bash function trace outputs was also reused in Bash-Editor. Without this inspiration the debugger would have never been integrated.
-
-
-== Trouble shooting
 === Debugger complains about already running debug session but there is none visible
 If this happens and you got a zombie debug session active which is not visible for you, do following:
 
@@ -115,3 +104,12 @@ Look for the PID which listens to port 33333 and kill it (kill -9 $pid).
 Check again  - if still a PID is active kill this one again.
 
 Now you are done and it will work again.
+
+== Technical details
+=== How does it work?
+- Debugger will temporary add a special remote connection script by adding a include line at top of debugged script.
+- Eclipse will do a remote connection to the remote connection script and start debug session.
+- Temporary code will be automatically removed when debug session ends
+ and you are 
+Thanks to Alex Kosinsky and his previous work on https://sourceforge.net/projects/basheclipse[basheclipse]. The idea used there to enable debugging of bash scripts in Eclipse by using bash function trace outputs was also reused in Bash-Editor. Without this inspiration the debugger would have never been integrated.
+
