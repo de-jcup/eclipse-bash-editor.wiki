@@ -44,16 +44,28 @@ CAUTION: At linux do not forget to add the `&` at the end to execute the process
 === Terminal command
 This command is repsonsible to start a graphical UI interface where the script will be launched
 ${BE_CMD_CALL} and ${BE_CMD_TITLE} are variables which will be injected automatically.
-shell
+
+==== When not using x-terminal-emulator
+You can define your own way to get things working, when you do not want to install the perl script `x-terminal-emulator` which does some magic with paramters automatically.
+
+===== gnome-terminal
+When using gnome-terminal directly, please use defaults and change terminal command to
+----
+gnome-terminal -- bash --login -c '${BE_CMD_CALL}'
+----
+_(for more details see https://github.com/de-jcup/eclipse-bash-editor/issues/150#issuecomment-494185500[#150] )_
+
 ==== Show result cmd 
 If you have problems starting up the terminal you can press `Show result cmd` butotn and get the resulting command
 string which is used by bash editor. You can copy the content and execute it inside a shell at your system. So you can tune up and play around easily in console. It contains the generated parts of ${BE_CMD_CALL} and ${BE_CMD_TITLE} as well. Only start command will not be added to output because it's not needed for testing - you already have got a bash instance running when working in console...
 
 You can test if your preference changes are working by pressing the <<section-preferences-test-terminal,Test Terminal>> button.
 
+
+
 [[section-preferences-test-terminal]]
-=== Test Tershellminal
-When you press and you are  `Test Terminal` in preferences, a simple test bash script will be executed by using your
+=== Test Terminal
+When you press `Test Terminal` in preferences, a simple test bash script will be executed by using your
 terminal setup. If your setup is correct, you will see (without a debug session):
 
 image::https://user-images.githubusercontent.com/11644753/53726043-75c96100-3e6d-11e9-9384-04c538752426.png[Screenshot terminal test button pressed]
