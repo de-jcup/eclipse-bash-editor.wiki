@@ -18,7 +18,7 @@ image::https://user-images.githubusercontent.com/11644753/53704592-39224900-3e1e
 == Configuration
 Open `Window->Preferences` and type `debug` into search field. Select then debug settings of bash editor:
 
-image::https://user-images.githubusercontent.com/11644753/57894914-3219ad00-7849-11e9-9bac-1a9bb57c0d29.png[Screenshot preferences]shell
+image::https://user-images.githubusercontent.com/11644753/57894914-3219ad00-7849-11e9-9bac-1a9bb57c0d29.png[Screenshot preferences]
 
 === Automatical launch in terminal
 When enabled a debug session will automatically open a terminal and starts the bash script to debug. When disabled
