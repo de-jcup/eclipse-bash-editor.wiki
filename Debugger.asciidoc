@@ -29,7 +29,7 @@ When an error occurres the terminal will be kept open, exit code 0 will close th
 ends.
 
 TIP: You have to use `set -e` inside your code to have correct exit codes...
-shell
+
 === Keep Terminal always open
 With this option enabled, the terminal will alwJust release 2.2.0 on marketplace containing the changes. Please setup your mapped user home in preferences there and give me feedback if its now working with WSL.ays be open, no matter which exit code returned.
 
