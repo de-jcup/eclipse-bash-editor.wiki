@@ -122,6 +122,7 @@ Now you are done and it will work again.
 - Debugger will temporary add a special remote connection script by adding a include line at top of debugged script.
 - Eclipse will do a remote connection to the remote connection script and start debug session.
 - Temporary code will be automatically removed when debug session ends
- and you are 
-Thanks to Alex Kosinsky and his previous work on https://sourceforge.net/projects/basheclipse[basheclipse]. The idea used there to enable debugging of bash scripts in Eclipse by using bash function trace outputs was also reused in Bash-Editor. Without this inspiration the debugger would have never been integrated.
+ and you are done
+
+_Thanks to Alex Kosinsky and his previous work on https://sourceforge.net/projects/basheclipse[basheclipse]. The idea used there to enable debugging of bash scripts in Eclipse by using bash function trace outputs was also reused in Bash-Editor. Without this inspiration the debugger would have never been integrated._
 
