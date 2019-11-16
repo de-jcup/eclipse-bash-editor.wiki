@@ -27,7 +27,7 @@ only the remote debug session will be started and you have to start the bashscri
 === Keep Terminal open on errors
 When an error occurres the terminal will be kept open, exit code 0 will close the terminal automatically when debug session
 ends.
-
+ and `*.sh` should be linked to bash as well.
 TIP: You have to use `set -e` inside your code to have correct exit codes...
 
 === Keep Terminal always open
@@ -96,7 +96,7 @@ Try out your preferences working with <<section-preferences-test-terminal, Test 
 [[section-windows]]
 === Windows and you are 
 You have to install a bash variant, e.g. `GIT for Windows` includes a full working bash. Bash editor will simply use `cmd.exe` and `bash` to bring up a terminal visualization on debug time. So you need at least
-access to `cmd.exe` and have a bash installation inside `PATH`.
+access to `cmd.exe`, have a bash installation inside `PATH` and `*.sh` should be linked to bash as well.
 
 [[section-mashellc]]
 === Mac
