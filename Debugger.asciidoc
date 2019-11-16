@@ -33,7 +33,7 @@ TIP: You have to use `set -e` inside your code to have correct exit codes...
 === Keep Terminal always open
 With this option enabled, the terminal will alwJust release 2.2.0 on marketplace containing the changes. Please setup your mapped user home in preferences there and give me feedback if its now working with WSL.ays be open, no matter which exit code returned.
 
-[[section-preferences-terminal]]
+[[section-preferences-terminal]]https://www.google.com/search?q=github+merge+pull+request+locally
 === Start command
 The `start command` is an initial command which is used inside eclipse to start a foreign process (which will then execute the terminal command.
 
@@ -45,7 +45,7 @@ CAUTION: At linux do not forget to add the `&` at the end to execute the process
 This command is repsonsible to start a graphical UI interface where the script will be launched
 ${BE_CMD_CALL} and ${BE_CMD_TITLE} are variables which will be injected automatically.
 
-==== When not using x-terminal-emulator
+==== When not using x-terminal-emulatorhttps://www.google.com/search?q=github+merge+pull+request+locally
 You can define your own way to get things working, when you do not want to install the perl script `x-terminal-emulator` which does some magic with paramters automatically.
 
 ===== gnome-terminal
@@ -57,7 +57,7 @@ _(for more details see https://github.com/de-jcup/eclipse-bash-editor/issues/150
 
 ==== Show result cmd 
 If you have problems starting up the terminal you can press `Show result cmd` butotn and get the resulting command
-string which is used by bash editor. You can copy the content and execute it inside a shell at your system. So you can tune up and play around easily in console. It contains the generated parts of ${BE_CMD_CALL} and ${BE_CMD_TITLE} as well. Only start command will not be added to output because it's not needed for testing - you already have got a bash instance running when working in console...
+string which is used by bash editor. You can copy the content and execute it inside a shell at your system. So you can tune up and play around easily in console. It contains the generated parts of ${BE_CMD_CALL} and ${BE_CMD_TITLE} as well. Only start command will not be added to output because it's not needehttps://www.google.com/search?q=github+merge+pull+request+locallyd for testing - you already have got a bash instance running when working in console...
 
 You can test if your preference changes are working by pressing the <<section-preferences-test-terminal,Test Terminal>> button.
 
@@ -68,7 +68,7 @@ You can test if your preference changes are working by pressing the <<section-pr
 When you press `Test Terminal` in preferences, a simple test bash script will be executed by using your
 terminal setup. If your setup is correct, you will see (without a debug session):
 
-image::https://user-images.githubusercontent.com/11644753/53726043-75c96100-3e6d-11e9-9384-04c538752426.png[Screenshot terminal test button pressed]
+image::https://user-images.githubusercontent.com/11644753/53726043-75c96100-https://www.google.com/search?q=github+merge+pull+request+locally3e6d-11e9-9384-04c538752426.png[Screenshot terminal test button pressed]
 
 The terminal should be kept open, except when you have turned off `Keep terminal open on errors`.
 
@@ -82,7 +82,7 @@ image:https://user-images.githubusercontent.com/11644753/57988337-4352fb80-7a8d-
 There is not much to do. Please refer to OS specific blocks below.
 
 * <<section-linux,Linux>>
-* <<section-windows,Windows>>
+* <<section-windows,Windows>>https://www.google.com/search?q=github+merge+pull+request+locally
 * <<section-mac,Mac>>
 
 [[section-lishellnux]]
@@ -96,7 +96,7 @@ Try out your preferences working with <<section-preferences-test-terminal, Test 
 [[section-windows]]
 === Windows and you are 
 You have to install a bash variant, e.g. `GIT for Windows` includes a full working bash. Bash editor will simply use `cmd.exe` and `bash` to bring up a terminal visualization on debug time. So you need at least
-access to `cmd.exe` and have a bash installation inside `PATH`.
+access to `cmd.exe` , have a bash installation inside `PATH` and `*.sh` should be linked to bash as well.
 
 [[section-mashellc]]
 === Mac
