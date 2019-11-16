@@ -85,7 +85,7 @@ There is not much to do. Please refer to OS specific blocks below.
 * <<section-windows,Windows>>
 * <<section-mac,Mac>>
 
-[[section-lishellnux]]
+[[section-linux]]
 === Linux
 When you are working with `Gnome` or `Mate` desktop environment it will work out of the box.
 
@@ -98,7 +98,7 @@ Try out your preferences working with <<section-preferences-test-terminal, Test 
 You have to install a bash variant, e.g. `GIT for Windows` includes a full working bash. Bash editor will simply use `cmd.exe` and `bash` to bring up a terminal visualization on debug time. So you need at least
 access to `cmd.exe`, have a bash installation inside `PATH` and `*.sh` should be linked to bash as well.
 
-[[section-mashellc]]
+[[section-mac]]
 === Mac
 It should work - currently I have no possibility to test it. Please see <<sectino-linux,Linux>> block before and the XTerminal command. There should be a terminal command for apple which could be entered there.
 
