@@ -94,7 +94,7 @@ If your are using another Desktop Environment (e.g. KDE) you will have to change
 Try out your preferences working with <<section-preferences-test-terminal, Test Terminal>> button.
 
 [[section-windows]]
-=== Windows and you are 
+=== Windows
 You have to install a bash variant, e.g. `GIT for Windows` includes a full working bash. Bash editor will simply use `cmd.exe` and `bash` to bring up a terminal visualization on debug time. So you need at least
 access to `cmd.exe`, have a bash installation inside `PATH` and `*.sh` should be linked to bash as well.
 
