@@ -107,6 +107,10 @@ access to `cmd.exe`, and your bash installation is available by your `PATH` envi
 
 When you have installed Git for windows (32bit) from https://git-scm.com/download/win you should add `C:\Program Files (x86)\Git\bin` to your PATH variable so "bash" call on command line will open a bash.
 
+The initial preferences for launcher and terminal command at a Windows machine looks like this:
+
+image::https://user-images.githubusercontent.com/11644753/69000648-2f207780-08d3-11ea-9ff7-801f3db6b313.png[preferences on windows10]
+
 TIP: If you change your `PATH` environment variable and you have a running eclipse instance you have to 
      close eclipse and start a new fresh instance. Otherwise those changes have no effect.
 
