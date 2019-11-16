@@ -81,6 +81,11 @@ image:https://user-images.githubusercontent.com/11644753/57988337-4352fb80-7a8d-
 == Prerequisites
 There is not much to do. Please refer to OS specific blocks below.
 
+[[section-debugger-update-note]]
+NOTE: Version <2.2.3 did contain a bug in Windows setup. Was fixed with V2.2.3 But to provide the new windows settings
+      the preferences are set with new defaults on startup. So if you have customized values for launcher and terminal
+      command, you should backup them inside a text file before updating to 2.2.3
+
 * <<section-linux,Linux>>
 * <<section-windows,Windows>>
 * <<section-mac,Mac>>
