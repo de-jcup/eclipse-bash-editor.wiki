@@ -17,7 +17,7 @@ There is a https://youtu.be/RADZtPY_rCQ[YouTube Video] available showing the deb
 image::https://user-images.githubusercontent.com/11644753/53704592-39224900-3e1e-11e9-93e4-5720305596e2.png[Screenshot]
 
 ==== Windows
-There is another video at https://youtu.be/Qwjx5XFFRFw[YouTube Video] available showing the debugger in action on a Windows 10 machine.
+There is another video at https://youtu.be/Qwjx5XFFRFw[YouTube] available showing the debugger in action on a Windows 10 machine.
 
 
 
