@@ -109,7 +109,7 @@ When you have installed Git for windows (32bit) from https://git-scm.com/downloa
 
 The initial preferences for launcher and terminal command at a Windows machine looks like this:
 
-image::https://user-images.githubusercontent.com/11644753/69000648-2f207780-08d3-11ea-9ff7-801f3db6b313.png[preferences on windows10]
+image::https://user-images.githubusercontent.com/11644753/69001109-a1945600-08d9-11ea-9a46-a57cfb90d361.png[preferences on windows10]
 
 TIP: If you change your `PATH` environment variable and you have a running eclipse instance you have to 
      close eclipse and start a new fresh instance. Otherwise those changes have no effect.
