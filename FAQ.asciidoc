@@ -54,3 +54,21 @@ see https://github.com/de-jcup/eclipse-bash-editor/issues/99
 
 # How can I install bash editor offline?
 Normally the https://marketplace.eclipse.org/content/bash-editor[Eclipse Marketplace] should be the preferred way to install. But if *absolutely necessary*, you can use a local update site. An example zip file of an update site for `bash editor` in version `1.5.3` is available at https://github.com/de-jcup/eclipse-bash-editor/issues/110. It's designed as a template and also describes howto install the plugin by the local site and also how to setup/integrate newer bash editor versions into the template.
+
+# Install fails with "Unable to read repository at ..."
+The plugin update site is hosted at https://bintray.com which is a very wellknown provider - e.g. complete `JCenter` repository is also located here. The certificates are directly maintained by JFrog and should always be valid - otherwise many maven and npm repositories would have big problems...
+
+So output messages containing error messages with `PKIX path` or `trustanchor` normally have their problem in usage of an JRE were certificate store is too old - or you are a victim of security attack (man in the middle). Details and suggestions how to fix (when no security attack...) can be found inside 
+https://github.com/de-jcup/eclipse-bash-editor/issues/147
+
+Some examples:
+[source,bash]
+----
+Unable to read repository at https://dl.bintray.com/de-jcup/basheditor/content.xml.
+PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+----
+[source,bash]
+----
+Unable to read repository at https://dl.bintray.com/de-jcup/basheditor/content.xml.
+Unexpected error: java.security.InvalidAlgorithmParameterException: the trustAnchors parameter must be non-empty"
+----
