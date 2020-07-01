@@ -75,3 +75,25 @@ PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderExce
 Unable to read repository at https://dl.bintray.com/de-jcup/basheditor/content.xml.
 Unexpected error: java.security.InvalidAlgorithmParameterException: the trustAnchors parameter must be non-empty"
 ----
+
+# How can I get more information about problems?
+If you want to create an issue for the plugin it's recommended to add error log information. Please follow the next steps to obtain more information:
+
+## Check eclipse error view
+Please do `Window->Show View->Other...` and enter `error` inside upcoming dialog:
+
+image::https://user-images.githubusercontent.com/11644753/56061098-d1d6ad80-5d68-11e9-9d57-9a1fbd3f9bd7.png[select eclipse error log view]
+
+Select the `error log view` and search inside the log view for problems with Bash Editor plugin (e.g.  it cannot start because of some problems etc).
+
+If there were errors inside opened logview:  Please copy the stacktrace and paste it to this issue
+
+## Describe your System
+Please open `Help-> About Eclipse IDE` again and select the tab `Configuration`.
+
+image::https://user-images.githubusercontent.com/11644753/56061392-97214500-5d69-11e9-98f5-ffcd589a2072.png[describe]
+
+Select `Copy to clipboard`and attach the information to this issue
+
+## Check eclipse log
+https://wiki.eclipse.org/FAQ_Where_can_I_find_that_elusive_.log_file%3F
