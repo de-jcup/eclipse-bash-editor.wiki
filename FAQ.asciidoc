@@ -41,7 +41,8 @@ Then add associated editor:
 image::https://user-images.githubusercontent.com/11644753/33759673-76943808-dc03-11e7-975b-3a289ae247a6.png[Associate with bash editor]
 
 # How can I execute shell scripts with bash editor?
-This was implemented with https://github.com/de-jcup/eclipse-bash-editor/issues/174 (please look into issue for more details)
+This was implemented with https://github.com/de-jcup/eclipse-bash-editor/issues/174 (please look into issue for more details). Next picture show how to launch bash scripts. If you want to customize execution commands you can do this is in https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger#configuration[debugger configuration].
+
 
 image::https://user-images.githubusercontent.com/11644753/81509852-de338e00-930d-11ea-9d75-81a02409f331.png[run as bash script]
 
