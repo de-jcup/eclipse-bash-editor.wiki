@@ -41,9 +41,15 @@ Then add associated editor:
 image::https://user-images.githubusercontent.com/11644753/33759673-76943808-dc03-11e7-975b-3a289ae247a6.png[Associate with bash editor]
 
 # How can I execute shell scripts with bash editor?
-There was a discussion about this at https://github.com/de-jcup/eclipse-bash-editor/issues/81 with result that
-bash editor has no such implementation because there exists already plugins for this case - e.g.
-https://marketplace.eclipse.org/content/easyshell . 
+This was implemented with https://github.com/de-jcup/eclipse-bash-editor/issues/174 (please look into issue for more details)
+
+image::https://user-images.githubusercontent.com/11644753/81509852-de338e00-930d-11ea-9d75-81a02409f331.png[run as bash script]
+
+Will create a launch configuration which can be modified
+
+image::https://user-images.githubusercontent.com/11644753/81509877-03c09780-930e-11ea-80ad-ae51e5698ae5.png[bash script launchconfiguration]
+
+
 
 # How can I install bash editor automated?
 On a linux docker image you can easily install the plugin automatically by using p2 director with following command:
