@@ -12,6 +12,7 @@ It can be directly installed by eclipse market place client or from website http
 
 ## Features
 - Integrated [debugger](https://github.com/de-jcup/eclipse-bash-editor/wiki/Debugger)
+- [Bash Call Hierarchy](https://github.com/de-jcup/eclipse-bash-editor/wiki/Bash-Call-Hierarchy)
 - Function hyperlinking ([YouTube video](https://youtu.be/RNNnLEBc-ys))  
   Pressing `CTRL` when hoovering with mouse over a function call a hyperlink will appear. Also linking to 
   external files having the function inside is possible.
