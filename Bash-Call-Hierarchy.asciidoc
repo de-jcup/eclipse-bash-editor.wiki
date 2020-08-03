@@ -1,4 +1,5 @@
 :toc: true
+:experimental: true
 
 == About
 Bash Call Hierarchy was introduced with version https://github.com/de-jcup/eclipse-bash-editor/releases/tag/v2.4.0[V2.4.0]. Initial issue was https://github.com/de-jcup/eclipse-bash-editor/issues/60[#60]
@@ -12,15 +13,18 @@ image:https://user-images.githubusercontent.com/11644753/89134560-59c86400-d526-
 === Show call hierarchy
 
 You can use
-- context menu of
- * editor:
- either on a function or at script level
- * outline:
- of editor (only at function items)
- * project:
- explorer, navigator etc.
-- source menu when your active editor is bash editor
-- Just press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd> inside bash editor at function name or when just search for script usage, click inside editor (without selection)
+
+* Context menu:
+** Editor: +
+    either on a function or at script level
+** Outline: +
+   of editor (only at function items)
+** File: +
+   when inside Project Explorer, Navigator etc.
+* Source menu: +
+  when your active editor is bash editor
+* Shortcut inside editor: +
+  Just press kbd:[Ctrl+Shift+G] inside bash editor. Either without an active selection or you select a function definition inside editor before pressing the shortcut
 
 === Open part shown in call hiararchy view
 
