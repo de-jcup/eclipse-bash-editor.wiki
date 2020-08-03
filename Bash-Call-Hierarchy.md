@@ -9,7 +9,7 @@ You can use
 - context menu inside outline of editor (only at function items)
 - context menu inside project explorer, navigator etc.
 - source menu when your active editor is bash editor
-- Just press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd> inside bash editor at function name or when just search for script usage, click inside editor (no selection) and press mentioned key combination
+- Just press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd> inside bash editor at function name or when just search for script usage, click inside editor (without selection)
 
 ## What is searched?
 - scripts (source, exec)
