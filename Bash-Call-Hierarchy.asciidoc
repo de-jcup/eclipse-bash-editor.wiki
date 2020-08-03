@@ -28,6 +28,14 @@ You can use
 
 === Open part shown in call hiararchy view
 
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
 Just double click on a tree item inside `Bash Call Hierarchy` view and location will be opened in `Bash Editor`
 
 == What is searched?
@@ -40,6 +48,8 @@ Just double click on a tree item inside `Bash Call Hierarchy` view and location 
 === Bottom-up : "Who calls this function/script ?"
 
 This is supported. E.g. when selecting function "foo" inside "example1.sh" file and example2.sh is using foo inside its code, you will see example2.sh inside call hierarchy.
+
+TIP: When you see a call to a function and you want to jump to the definition, you can do this via https://github.com/de-jcup/eclipse-bash-editor/wiki/Function-hyperlinking[hyperlink] feature.
 
 === "Top-Down: What is function/script calling?"
 
