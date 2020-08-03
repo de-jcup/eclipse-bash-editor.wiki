@@ -28,7 +28,7 @@ You can use
 
 === Open part shown in call hiararchy view
 
-Just doubleclick on a tree item inside `Bash Call Hierarchy` view and location will be opened in `Bash Editor`
+Just double click on a tree item inside `Bash Call Hierarchy` view and location will be opened in `Bash Editor`
 
 == What is searched?
 
