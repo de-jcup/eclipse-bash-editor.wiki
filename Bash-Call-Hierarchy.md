@@ -4,12 +4,16 @@ Bash Call Hierarchy was introduced with version [V2.4.0](https://github.com/de-j
 ![image](https://user-images.githubusercontent.com/11644753/89134560-59c86400-d526-11ea-9f31-d73df8564030.png)
 
 ## Usage
+### Show call hierarchy
 You can use
 - context menu inside your editor either on a function or at script level
 - context menu inside outline of editor (only at function items)
 - context menu inside project explorer, navigator etc.
 - source menu when your active editor is bash editor
 - Just press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd> inside bash editor at function name or when just search for script usage, click inside editor (without selection)
+
+### Open part shown in call hiararchy view
+Just doubleclick on a tree item inside `Bash Call Hierarchy` view and location will be opened in `Bash Editor`
 
 ## What is searched?
 - scripts (source, exec)
