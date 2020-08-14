@@ -134,7 +134,7 @@ TIP: If you change your `PATH` environment variable and you have a running eclip
 It should work - currently I have no possibility to test it. Please see <<sectino-linux,Linux>> block before and the XTerminal command. There should be a terminal command for apple which could be entered there.
 
 == Trouble shooting
-=== I can't see the debug view, breakpoints etc.
+=== I can't see the debug and breakpoint view
 You have two choices:
 
 ==== Variant 1:Switch to DEBUG perspective
