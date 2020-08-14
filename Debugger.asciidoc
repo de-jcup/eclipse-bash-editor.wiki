@@ -134,6 +134,26 @@ TIP: If you change your `PATH` environment variable and you have a running eclip
 It should work - currently I have no possibility to test it. Please see <<sectino-linux,Linux>> block before and the XTerminal command. There should be a terminal command for apple which could be entered there.
 
 == Trouble shooting
+=== I can't see the debug view, breakpoints etc.
+You have two choices:
+
+==== Variant 1:Switch to DEBUG perspective
+Simply switch to debug perspective (contains already debug view, breakpoints view etc.).
+You can do this by opening `Window->Perspective->Open Perspective -> Debug` as shown in next picture:
+
+image::https://user-images.githubusercontent.com/11644753/90241928-538e8d80-de2c-11ea-947c-4e626c3e73df.png[Switch to debug perspective by main menu]
+
+==== Variant 2: Add wanted views to your current perspective
+Open the "Other views" dialog:
+ 
+image::https://user-images.githubusercontent.com/11644753/90242476-69508280-de2d-11ea-8ea2-c13d88d74917.png[Open view dialog]
+
+Then search for your wanted view (e.g. `Debug` or `Breakpoints`) - as shown in next picture:
+
+image::https://user-images.githubusercontent.com/11644753/90242614-a3ba1f80-de2d-11ea-94df-e89a53dec5d8.png[Select wanted dialog]
+
+When you pressed `Open` button the view it will be added to your current perspective where you can simply drag and drop to another location  - if wanted.
+
 === Debug session starts, but no terminal appears
 Please enable  and you are `Keep terminal always open` option in preferences. Having this option enabled you will always see the terminal output.
 If there is still no output,please test your terminal works by using <<section-preferences-test-terminal,Test Terminal>> button in preferences.
