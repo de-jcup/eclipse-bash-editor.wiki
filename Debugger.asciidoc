@@ -117,6 +117,10 @@ Try out your preferences working with <<section-preferences-test-terminal, Test 
 You have to install a bash variant, e.g. `GIT for Windows` includes a full working bash. Bash editor will simply use `cmd.exe` and `bash` to bring up a terminal visualization on debug time. So you need at least
 access to `cmd.exe`, and your bash installation is available by your `PATH` environment variable.
 
+Maybe it is necessary to enable `Use Git and optional Unixtools from the Command Prompt` at installer wizard page:
+
+image:https://user-images.githubusercontent.com/11644753/90990418-8b6ea100-e5a1-11ea-8d2f-bbbfc313e717.png[Maybe necessary steps in windows installer]
+
 *Example:*
 
 When you have installed Git for windows (32bit) from https://git-scm.com/download/win you should add `C:\Program Files (x86)\Git\bin` to your PATH variable so "bash" call on command line will open a bash.
