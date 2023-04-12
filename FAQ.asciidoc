@@ -83,6 +83,13 @@ Unable to read repository at https://dl.bintray.com/de-jcup/basheditor/content.x
 Unexpected error: java.security.InvalidAlgorithmParameterException: the trustAnchors parameter must be non-empty"
 ----
 
+# How can I auto format my bash scripts?
+There is no auto formatter implemented inside the plugin itself, but you can use external auto formmatters like https://github.com/lovesegfault/beautysh[beautysh] which is already configured as a default in preferences.
+
+image::https://user-images.githubusercontent.com/11644753/231512233-da64c291-3dc9-4321-bab9-7796e8a6a973.png[preference dialog for save actions with beatysh as default command]
+
+Just enable the checkbox, install https://github.com/lovesegfault/beautysh[beautysh] (or use another formatter tool) and your code will be automatically formatted on each file safe.
+
 # How can I get more information about problems?
 If you want to create an issue for the plugin it's recommended to add error log information. Please follow the next steps to obtain more information:
 
