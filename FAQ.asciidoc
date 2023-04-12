@@ -84,7 +84,7 @@ Unexpected error: java.security.InvalidAlgorithmParameterException: the trustAnc
 ----
 
 # How can I auto format my bash scripts?
-There is no auto formatter implemented inside the plugin itself, but you can use external auto formmatters like https://github.com/lovesegfault/beautysh[beautysh] which is already configured as a default in preferences.
+There is no auto formatter implemented inside the plugin itself, but you can use external formatting tools for safe actions. For example: like https://github.com/lovesegfault/beautysh[beautysh] which is already configured as a default in preferences.
 
 image::https://user-images.githubusercontent.com/11644753/231512233-da64c291-3dc9-4321-bab9-7796e8a6a973.png[preference dialog for save actions with beatysh as default command]
 
